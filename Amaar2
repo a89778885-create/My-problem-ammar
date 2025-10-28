@@ -1,0 +1,37 @@
+#include <iostream>
+#include <string>
+using namespace std;
+
+class Student {
+private:
+    int id;
+    string name;
+    float mark;
+
+public:
+    // Setter functions to set data
+    void setData(int i, string n, float m) {
+        id = i;
+        name = n;
+        mark = m;
+    }
+
+    // Getter function to display data
+    void showData() {
+        cout << "ID: " << id << endl;
+        cout << "Name: " << name << endl;
+        cout << "Mark: " << mark << endl;
+    }
+};
+
+int main() {
+    Student s1;
+
+    // Set data using public function
+    s1.setData(102, "Sara", 95.0);
+
+    // Display student information
+    s1.showData();
+
+    return 0;
+}
